@@ -1,5 +1,4 @@
-# Gmail Draft Automation via Google Sheets + Telegram Bot
-
+<<<<<<< HEAD
 Automatically create personalised Gmail drafts from a Google Sheet, triggered via a Telegram bot. Built to run 24/7 on [PythonAnywhere](https://www.pythonanywhere.com/).
 
 ---
@@ -272,3 +271,6 @@ token.pickle
 ## License
 
 MIT
+=======
+# EmailAuto
+>>>>>>> b3e22994edbb4d50655e3388b1db5275616ea434
